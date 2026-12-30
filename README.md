@@ -12,11 +12,6 @@
 -|-   -->
 
 <p align="center">
-  <a href="https://github.com/yumidev00">
-    <img align="center"
-         height="150em"
-         src="https://github-readme-stats.vercel.app/api?username=yumidev00&show_icons=true&include_all_commits=false&count_private=true&theme=graywhite&hide_border=true" />
-  </a>
     
   <a href="https://github.com/yumidev00">
     <img align="center"
